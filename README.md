@@ -1,0 +1,7 @@
+# World's Worst Alarm Clock: Wake the Cat
+
+[![make.fun · u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+[![rank](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/acakacak099-creator/alarm-cat-20261217-repo/rank.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+[![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/acakacak099-creator/alarm-cat-20261217-repo/reward.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+
+Standing on a wobbling stack of books, a red-faced twin-bell alarm clock screams through a megaphone, bangs a frying pan, and dumps ice over its own head — while the enormous orange cat sprawled belly-up across the bed blissfully snoozes its bell with one paw. Caption-free; the gag reads at a glance. `main.py` copies the bundled `entry.jpg` (1024×1024) to `/output/entry.png`.
